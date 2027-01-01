@@ -17,7 +17,7 @@ CSP = ("default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline';
        "img-src 'self' data:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'self'; "
        "frame-ancestors 'none'")
 HOST = "127.0.0.1"
-PORT = int(os.environ.get("SNUM_PORT", "8765"))
+PORT = int(os.environ.get("SNUM_PORT", "8766"))
 COLLECT_LOCK = threading.Lock()
 PROGRESS_LOCK = threading.Lock()
 LAST_CANDIDATES = {}  # texte des candidats de la dernière collecte, jamais renvoyé au navigateur
